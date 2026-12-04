@@ -993,22 +993,22 @@
         },
         {
             "name": "xwp/stream",
-            "version": "v4.4.0",
+            "version": "v4.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/xwp/stream-dist.git",
-                "reference": "271c7240a4d9ba9d29dcb5f5bc46409d143c4a66"
+                "reference": "5347f437130f26acb251bddd12e26962d7e0c81f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/xwp/stream-dist/zipball/271c7240a4d9ba9d29dcb5f5bc46409d143c4a66",
-                "reference": "271c7240a4d9ba9d29dcb5f5bc46409d143c4a66",
+                "url": "https://api.github.com/repos/xwp/stream-dist/zipball/5347f437130f26acb251bddd12e26962d7e0c81f",
+                "reference": "5347f437130f26acb251bddd12e26962d7e0c81f",
                 "shasum": ""
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0",
                 "ext-json": "*",
-                "php": ">=7.2",
+                "php": ">=7.4",
                 "woocommerce/action-scheduler": "^3.9"
             },
             "require-dev": {
@@ -1019,7 +1019,8 @@
                 "php-coveralls/php-coveralls": "^2.5",
                 "phpcompatibility/php-compatibility": "dev-develop as 9.99.99",
                 "phpcompatibility/phpcompatibility-wp": "^2.1",
-                "phpunit/phpunit": "^9.6",
+                "phpunit/phpunit": "^11.3.3",
+                "rector/rector": "^2.6",
                 "roots/wordpress": "^6.9",
                 "wordpress/mcp-adapter": "^0.5",
                 "wp-cli/wp-cli-bundle": "^2.6",
@@ -1036,7 +1037,8 @@
                 "wp-plugin/wp-crontrol": "1.21.0",
                 "wp-theme/twentytwentythree": "^1.0",
                 "xwp/wait-for": "^0.0.1",
-                "yoast/phpunit-polyfills": "^1.1"
+                "yoast/phpunit-polyfills": "4.0.0 as 1.1.5",
+                "yoast/wp-test-utils": "^1.2"
             },
             "type": "wordpress-plugin",
             "extra": {
@@ -1063,9 +1065,9 @@
             "description": "Track WordPress user and system actions for debugging, logging and compliance purposes",
             "homepage": "https://wordpress.org/plugins/stream/",
             "support": {
-                "source": "https://github.com/xwp/stream-dist/tree/v4.4.0"
+                "source": "https://github.com/xwp/stream-dist/tree/v4.5.0"
             },
-            "time": "2026-08-31T13:43:57+00:00"
+            "time": "2026-11-12T11:48:38+00:00"
         }
     ],
     "aliases": [],
