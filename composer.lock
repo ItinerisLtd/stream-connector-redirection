@@ -993,16 +993,16 @@
         },
         {
             "name": "xwp/stream",
-            "version": "v4.5.0",
+            "version": "v4.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/xwp/stream-dist.git",
-                "reference": "5347f437130f26acb251bddd12e26962d7e0c81f"
+                "reference": "c7f0af259b4e3393283db857b501ce5bfd6cf127"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/xwp/stream-dist/zipball/5347f437130f26acb251bddd12e26962d7e0c81f",
-                "reference": "5347f437130f26acb251bddd12e26962d7e0c81f",
+                "url": "https://api.github.com/repos/xwp/stream-dist/zipball/c7f0af259b4e3393283db857b501ce5bfd6cf127",
+                "reference": "c7f0af259b4e3393283db857b501ce5bfd6cf127",
                 "shasum": ""
             },
             "require": {
@@ -1065,9 +1065,9 @@
             "description": "Track WordPress user and system actions for debugging, logging and compliance purposes",
             "homepage": "https://wordpress.org/plugins/stream/",
             "support": {
-                "source": "https://github.com/xwp/stream-dist/tree/v4.5.0"
+                "source": "https://github.com/xwp/stream-dist/tree/v4.5.1"
             },
-            "time": "2026-11-12T11:48:38+00:00"
+            "time": "2026-11-16T14:29:42+00:00"
         }
     ],
     "aliases": [],
