@@ -3,7 +3,7 @@
  * Plugin Name:     Stream - Redirection
  * Plugin URI:      https://www.itineris.co.uk/
  * Description:     Redirection plugin connector for Stream to track redirect management
- * Version:         0.1.0
+ * Version:         0.1.3
  * Author:          Itineris Limited
  * Author URI:      https://www.itineris.co.uk/
  * Text Domain:     stream-connector-redirection

@@ -9,15 +9,42 @@ use WP_Stream\Connector;
 
 class Redirection extends Connector {
     /**
+     * Whether the next redirection_redirect_updated is for a new redirect: Redirection 5.9+ passes an ID either way.
+     */
+    private bool $creating = false;
+
+    /**
      * Set here, not redeclared: Stream 4.5 typed these properties, 4.4 did not.
      */
     public function __construct()
     {
         $this->name = 'redirection';
         $this->actions = [
+            'redirection_create_redirect',
+            'redirection_update_redirect',
             'redirection_redirect_deleted',
             'redirection_redirect_updated',
         ];
+    }
+
+    /**
+     * Filter Redirection runs just before it inserts a redirect; the data is returned as it is.
+     */
+    public function callback_redirection_create_redirect(mixed $data): mixed
+    {
+        $this->creating = true;
+
+        return $data;
+    }
+
+    /**
+     * Filter Redirection runs just before it updates a redirect; the data is returned as it is.
+     */
+    public function callback_redirection_update_redirect(mixed $data): mixed
+    {
+        $this->creating = false;
+
+        return $data;
     }
 
     public function get_label(): string
@@ -41,11 +68,8 @@ class Redirection extends Connector {
 
     public function callback_redirection_redirect_updated(int|Red_Item $insert, Red_Item $item): void
     {
-        if ($insert instanceof Red_Item) {
-            $action = 'updated';
-        } else {
-            $action = 'created';
-        }
+        $action = $this->creating ? 'created' : 'updated';
+        $this->creating = false;
 
         $from = $item->get_url();
         $to = $item->get_action_data();
